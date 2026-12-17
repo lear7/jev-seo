@@ -30,7 +30,7 @@ from jevseo.parse import host_key, normalize_url, parse_page
 
 
 def http_proxy() -> str | None:
-    """Optional outbound proxy for IP-restricted sites (e.g. http://127.0.0.1:8900)."""
+    """Optional outbound proxy for IP-restricted sites (e.g. http://127.0.0.1:8800)."""
     return secret("JEVSEO_HTTP_PROXY") or secret("HTTPS_PROXY") or secret("HTTP_PROXY")
 
 
